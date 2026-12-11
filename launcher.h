@@ -51,7 +51,7 @@
 
 // the perf calculation is running over a network with multiple systems (nodes)
 // each node broadcasts work computed by itself to all other nodes to avoid duplication
-// the work items recieved from other nodes are added to current node's complete TT
+// the work items received from other nodes are added to current node's complete TT
 // a new node can also request the *entire* completeTT to be sent from one of the existing nodes
 #define MULTI_NODE_NETWORK_MODE 1
 uint64 numItemsFromPeers = 0;
